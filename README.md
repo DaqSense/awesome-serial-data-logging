@@ -10,6 +10,8 @@ This list focuses on tools that help you capture, timestamp, parse, plot, export
 
 Maintained for hardware teams, firmware developers, test engineers, students, and anyone who has ever needed to turn a serial stream into a trustworthy log file.
 
+If this helped you find a serial data logger, please star the repo so other hardware and test teams can find it too.
+
 ## Contents
 
 - [Featured](#featured)
@@ -24,6 +26,7 @@ Maintained for hardware teams, firmware developers, test engineers, students, an
 - [Hardware and Protocol Helpers](#hardware-and-protocol-helpers)
 - [Tutorials and Guides](#tutorials-and-guides)
 - [Choosing a Tool](#choosing-a-tool)
+- [Submit a Tool](#submit-a-tool)
 - [Contributing](#contributing)
 
 ## Featured
@@ -133,6 +136,14 @@ Maintained for hardware teams, firmware developers, test engineers, students, an
 | Excel handoff | DaqSense CSV exports, Microsoft Data Streamer, openpyxl |
 | Linux terminal workflow | tio, picocom, minicom, screen, socat |
 | RS232/RS485 troubleshooting | RealTerm, Docklight, Eltima Serial Port Monitor, 232Analyzer |
+
+## Submit a Tool
+
+Missing a serial monitor, CSV logger, RS232 utility, pySerial script, Arduino tool, or lab logging resource?
+
+- Open an issue with the resource name, link, platform, and what it logs.
+- Open a pull request if you already know which section it belongs in.
+- Keep descriptions neutral and useful so the list stays easy to trust.
 
 ## Contributing
 

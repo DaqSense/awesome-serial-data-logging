@@ -1,0 +1,46 @@
+name: Suggest a resource
+description: Suggest a serial monitor, CSV logger, tutorial, library, or hardware resource.
+title: "Add: "
+labels:
+  - resource suggestion
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Resource name
+      placeholder: DaqSense, CoolTerm, pySerial, etc.
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      placeholder: https://example.com/
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Best category
+      options:
+        - Serial Monitors and Terminals
+        - CSV Loggers and Data Capture Tools
+        - Arduino and Microcontroller Tools
+        - Python Serial Logging
+        - Command Line Tools
+        - RS232 and COM Port Tools
+        - Visualization and Plotting
+        - Excel and Lab Workflows
+        - Hardware and Protocol Helpers
+        - Tutorials and Guides
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs
+      description: Mention platforms, export formats, timestamp support, plotting, binary capture, automation, or other useful details.
+      placeholder: This tool logs USB serial data to CSV on Windows and supports live plotting.
+    validations:
+      required: true
