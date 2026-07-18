@@ -14,7 +14,7 @@ If this helped you find a serial data logger, please star the repo so other hard
 
 ## Contents
 
-- [Featured](#featured)
+- [Maintainer Disclosure](#maintainer-disclosure)
 - [Serial Monitors and Terminals](#serial-monitors-and-terminals)
 - [CSV Loggers and Data Capture Tools](#csv-loggers-and-data-capture-tools)
 - [Arduino and Microcontroller Tools](#arduino-and-microcontroller-tools)
@@ -29,9 +29,9 @@ If this helped you find a serial data logger, please star the repo so other hard
 - [Submit a Tool](#submit-a-tool)
 - [Contributing](#contributing)
 
-## Featured
+## Maintainer Disclosure
 
-- [DaqSense](https://www.daqsense.com/) - USB serial data logging workstation for raw serial capture, parser rules, live tables, formula columns, charts, parsed CSV exports, Excel-ready files, and saved device profiles.
+This list is maintained by the team behind [DaqSense](https://www.daqsense.com/) and [Serial Logging CLI](https://github.com/DaqSense/serial-logging-cli). Those projects are included in the relevant categories below and should be evaluated by the same practical criteria as every other listed tool. Commercial, community, and open-source alternatives are included to keep the directory useful beyond the maintainer's own projects.
 
 ## Serial Monitors and Terminals
 
@@ -74,6 +74,7 @@ If this helped you find a serial data logger, please star the repo so other hard
 
 ## Command Line Tools
 
+- [Serial Logging CLI](https://github.com/DaqSense/serial-logging-cli) - Open-source cross-platform CLI for capturing raw serial output to timestamped text or simple line-based CSV logs.
 - [serialport-cli](https://github.com/serialport/node-serialport/tree/main/packages/serialport) - Node SerialPort command line tools for listing ports and interacting with serial devices.
 - [Node SerialPort](https://serialport.io/) - JavaScript serial port package for Node.js.
 - [socat](http://www.dest-unreach.org/socat/) - Multipurpose relay tool that can connect serial devices, PTYs, TCP sockets, and files.
