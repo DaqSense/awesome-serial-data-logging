@@ -39,6 +39,7 @@ This list is maintained by the team behind [DaqSense](https://www.daqsense.com/)
 - [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) - Classic terminal client for Windows and Unix with serial support and session logging.
 - [Tera Term](https://teratermproject.github.io/index-en.html) - Open-source Windows terminal emulator with serial connections, logging, and macro automation.
 - [RealTerm](https://realterm.sourceforge.io/) - Engineering-focused serial and TCP terminal for capturing, controlling, and debugging binary or difficult serial streams.
+- [SerialTT](https://github.com/train7-chw/SerialTT) - Free, portable Windows serial monitor and debugging suite with timestamp logging, 24-bit ANSI, 24 macros with auto-CRC, Modbus RTU, record/replay, 4-channel live CSV/Regex plotting, CRC analyzer, and 4-port logic/timing analyzer.
 - [tio](https://github.com/tio/tio) - Simple TTY terminal I/O tool for serial devices.
 - [picocom](https://github.com/npat-efault/picocom) - Minimal dumb-terminal program for serial ports.
 - [minicom](https://salsa.debian.org/minicom-team/minicom) - Menu-driven serial communication program commonly used on Linux.
